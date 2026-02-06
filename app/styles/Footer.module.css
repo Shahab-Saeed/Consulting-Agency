@@ -1,0 +1,125 @@
+.footer {
+  display: flex;
+  padding-top: 20px;
+  padding-bottom: 10px;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  background: linear-gradient(to right, #4ebfdf, #76a3ea);
+}
+
+/* ===== LEFT SIDE ===== */
+.footer .c1 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer .c1 .c1a .logo {
+  cursor: pointer;
+}
+
+.footer .c1 .c1b {
+  font-size: 14px;
+}
+
+.footer .c1 .c1c {
+  font-size: 16px;
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+/* ===== RIGHT SIDE ===== */
+.footer .c2 .c2a {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.footer .c2 .c2b {
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.footer .c2 .c2c {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer .c2 .c2c input {
+  border: 1px solid black;
+  padding: 8px 4px;
+  width: 300px;
+  border-radius: 8px;
+}
+
+.footer .c2 .c2c .c2ca {
+  border: 1px solid black;
+  padding: 8px 14px;
+  border-radius: 4px;
+  background: linear-gradient(to right, #a855f7, #3b82f6);
+      cursor: pointer;
+
+}
+
+/* =========================
+   RESPONSIVE (TABLET)
+   ========================= */
+@media (max-width: 900px) {
+  .footer {
+    justify-content: center;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .footer .c1 .c1c {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .footer .c2 {
+    text-align: center;
+  }
+
+  .footer .c2 .c2c {
+    justify-content: center;
+  }
+}
+
+/* =========================
+   RESPONSIVE (MOBILE)
+   ========================= */
+@media (max-width: 600px) {
+  .footer {
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 20px;
+  }
+
+  .footer .c1 {
+    align-items: center;
+  }
+
+  .footer .c1 .c1c {
+    gap: 14px;
+    font-size: 14px;
+  }
+
+  .footer .c2 .c2c {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .footer .c2 .c2c input {
+    width: 100%;
+  }
+
+  .footer .c2 .c2c .c2ca {
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+  }
+}

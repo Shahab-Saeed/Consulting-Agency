@@ -1,0 +1,197 @@
+
+
+/* ===== Scroll / Load Animation ===== */
+
+
+/* Initial state: slightly above and invisible */
+.c1, .c2, .c3 {
+  opacity: 0;
+  transform: translateY(-50px);
+  transition: all 0.8s ease-out;
+}
+
+/* Active state: moves to original position and becomes visible */
+.c1.active, .c2.active, .c3.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.home {
+/* padding-top: 80px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url("/assets/bgimage1.png");
+  background-repeat: no-repeat;
+  background-position:top left;
+  background-size: contain; /* important */
+}
+
+
+
+
+.home .c1 { 
+  margin-top: 10px;
+  border: 1px solid black;
+  width: fit-content;
+  padding: 2px 10px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  border-radius: 20px;
+  align-items: center;
+}
+
+.home .c1 .text {
+  font-size: 12px;
+  text-align: center;
+}
+
+.home .c2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.home .c2 .p1 {
+  font-size: 79px;
+  text-align: center;
+}
+
+.home .c2 .p21 {
+  margin-bottom: 20px;
+}
+
+.gradient {
+  background: linear-gradient(to right, #a855f7, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.home .c3 {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.home .c3 .p1 {
+  font-size: 16px;
+
+}
+
+.home .c3 .p2 {
+  display: flex;
+  gap: 40px;
+}
+
+/* =========================
+   Medium screens (tablets)
+   ========================= */
+@media (max-width: 1024px) {
+
+  .home .c1 {
+    margin-bottom: 20px;
+  }
+
+  .home .c2 .p1 {
+    font-size: 56px;
+  }
+
+  .home .c2 .p2 {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .home .c2 img {
+    width: 90%;
+    height: auto;
+  }
+}
+
+/* =========================
+   Small screens (mobile)
+   ========================= */
+@media (max-width: 640px) {
+  .home {
+    padding: 0 16px;
+  }
+
+  .home .c1 {
+    padding: 4px 12px;
+  }
+
+  .home .c1 .text {
+    font-size: 11px;
+  }
+
+  .home .c2 .p1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    /* line-height: 1.15; */
+  }
+
+  .home .c2 .p2 {
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .home .c2 .p21 {
+    margin-bottom: 30px;
+  }
+
+  .home .c2 img {
+    width: 100%;
+    height: auto;
+  }
+
+  .home .c3 .p2 {
+    flex-wrap: wrap;
+    justify-content: center;
+padding: 0px 50px;
+  }
+
+}
+
+@media (max-width: 400px) {
+  .home {
+    padding: 0 16px;
+  }
+
+  .home .c1 {
+    padding: 4px 12px;
+    margin-bottom: 30px;
+  }
+
+  .home .c1 .text {
+    font-size: 11px;
+
+  }
+
+  .home .c2 .p1 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    /* line-height: 1.15; */
+  }
+
+  .home .c2 .p2 {
+    font-size: 18px;
+    font-weight: 0;
+
+  }
+
+  .home .c2 .p21 {
+    margin-bottom: 30px;
+  }
+
+  .home .c2 img {
+    width: 100%;
+    height: auto;
+  }
+}

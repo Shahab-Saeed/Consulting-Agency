@@ -1,0 +1,27 @@
+.endline {
+    background: linear-gradient(to right, #4ebfdf, #76a3ea);
+    width: 100%;
+}
+
+.endline .text {
+    padding: 20px 130px 10px;
+    border-top: 1px solid #000;
+    box-sizing: border-box;
+}
+
+/* Tablet screens */
+@media (max-width: 1024px) {
+    .endline .text {
+        padding: 20px 60px 10px;
+        text-align: center;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 768px) {
+    .endline .text {
+        padding: 15px 20px 10px;
+        text-align: center;
+        font-size: 14px;
+    }
+}

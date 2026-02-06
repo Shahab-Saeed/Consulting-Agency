@@ -1,0 +1,237 @@
+.contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 30px;
+}
+.contact {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+.contact.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.contact .c1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact .c1 .p1 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.contact .c1 .p2 {
+    text-align: center;
+}
+
+.contact .c2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/* ===== FORM ===== */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 800px;
+}
+
+/* First two fields */
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+/* Inputs */
+.input {
+    flex: 1;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid linear-gradient(to right, #a855f7, #3b82f6);
+    outline: none;
+    font-size: 14px;
+}
+
+
+.input {
+  width: 100%;
+  padding: 14px 16px 14px 44px; /* left space for icon */
+  border-radius: 10px;
+  border: 1px solid linear-gradient(to right, #a855f7, #3b82f6);
+  outline: none;
+  font-size: 14px;
+}
+/* Input wrapper */
+.inputWrapper {
+  position: relative;
+  flex: 1;
+}
+
+
+.icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+
+
+/* Message */
+.textarea {
+    width: 100%;
+    height: 140px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid linear-gradient(to right, #a855f7, #3b82f6);
+    outline: none;
+    font-size: 14px;
+    resize: none;
+}
+
+
+
+/* Submit button (same as Connect) */
+.submitBtn {
+    align-self: flex-end;
+    margin-right: 30px;
+    cursor: pointer;
+    padding: 12px 26px;
+    border-radius: 999px;
+    background: linear-gradient(to right, #a855f7, #3b82f6);
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    transition: transform 0.2s ease;
+}
+
+.submitBtn:hover {
+    transform: scale(1.05);
+}
+
+/* ===== POPUP OVERLAY ===== */
+.popupOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(123, 17, 17, 0.35);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* ===== POPUP CARD ===== */
+
+
+.popup {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 14px;
+  width: 90%;
+  max-width: 380px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(168, 85, 247, 0.3);
+  animation: popupScale 0.3s ease;
+}
+
+@keyframes popupScale {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.popupIcon {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.popup h3 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.popup p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+/* ===== POPUP BUTTON ===== */
+.popupBtn {
+  padding: 10px 26px;
+  border-radius: 999px;
+  background: linear-gradient(to right, #a855f7, #3b82f6);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.2s ease;
+}
+
+.popupBtn:hover {
+  transform: scale(1.05);
+}
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+
+
+    .form {
+        
+        max-width: 400px;
+    }
+
+    .submitBtn {
+        width: 100%;
+        justify-content: center;
+            margin-right: 0px;
+
+    }
+}
+
+@media (max-width: 600px) {
+    .row {
+        flex-direction: column;
+    }
+
+
+    .form {
+        
+        max-width: 300px;
+    }
+
+    .submitBtn {
+        width: 100%;
+        justify-content: center;
+            margin-right: 0px;
+
+    }
+}
+
