@@ -8,7 +8,11 @@ import Work from "@/app/components/Work";
 import Contact from "@/app/components/Contact";
 import Footer from "@/app/components/Footer";
 
+
+
 const Page = () => {
+
+  
   const [darkMode, setDarkMode] = useState(false);
 
   // Load saved dark mode from localStorage
